@@ -17,8 +17,9 @@
 <tr><th align="center">LIMO (R-07) 순찰</th><th align="center">TurtleBot3 (R-05 / R-06) 순찰</th></tr>
 </thead>
 <tbody><tr><td align="center"><img src="docs/images/patrol_limo_driving.gif" alt="LIMO 순찰 주행" width="100%" /></td><td align="center"><img src="docs/images/patrol_turtlebot_driving.gif" alt="TurtleBot3 순찰 주행" width="100%" /></td></tr></tbody>
-<tbody><tr><td align="center"><a href="https://youtu.be/W13FbSS3s6g">▶ 시연 영상 1</a></td><td align="center"><a href="https://youtu.be/5YQFwCbIxe0">▶ 시연 영상 2</a></td></tr></tbody>
 </table>
+
+<p align="center"><a href="https://youtu.be/m2uZAL5yL8E">▶ 전체 시연 영상</a></p>
 
 ---
 
