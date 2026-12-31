@@ -19,7 +19,7 @@
 <tbody><tr><td align="center"><img src="docs/images/patrol_limo_driving.gif" alt="LIMO 순찰 주행" width="100%" /></td><td align="center"><img src="docs/images/patrol_turtlebot_driving.gif" alt="TurtleBot3 순찰 주행" width="100%" /></td></tr></tbody>
 </table>
 
-<p align="center"><a href="https://youtu.be/m2uZAL5yL8E">▶ 전체 시연 영상</a></p>
+<p align="center"><a href="https://youtu.be/ZYVP7f7QbS0">▶ 전체 시연 영상</a></p>
 
 ---
 
